@@ -1,0 +1,42 @@
+<?php
+return [
+    "printers" => [
+        "name" => "الاسم",
+        "branch_id" => "الفرع",
+        "is_active" => "نشط",
+        "connection_type" => "نوع الاتصال",
+        'options.host' => "المضيف",
+        'options.port' => "المنفذ",
+        'options.timeout_ms' => "مهلة الانتظار",
+        'options.retries' => "عدد المحاولات",
+        'options.cut_paper' => "قص الورق",
+        'options.beep' => "تنبيه صوتي",
+        'options.open_cash_drawer' => "فتح درج النقود",
+        'options.spooler_name' => "اسم المجمّع (Spooler)",
+        'options.paper_size' => "حجم الورق",
+        'options.orientation' => "الاتجاه",
+        'options.copies' => "عدد النسخ",
+        'options.raw' => "الوضع الخام",
+        'options.fallback_text_mode' => "وضع النص الاحتياطي",
+        'options.margins' => "الهوامش",
+        'options.margins.top' => "الهامش العلوي",
+        'options.margins.right' => "الهامش الأيمن",
+        'options.margins.bottom' => "الهامش السفلي",
+        'options.margins.left' => "الهامش الأيسر",
+        'options.vendor_id' => "معرّف المورّد",
+        'options.product_id' => "معرّف المنتج",
+        'options.interface_index' => "فهرس الواجهة",
+        'options.endpoint' => "نقطة النهاية",
+        'options.detach_kernel_driver' => "فصل برنامج تشغيل النواة",
+        'options.sides' => "الأوجه",
+        'options.color_mode' => "وضع الألوان",
+    ],
+
+    "print_agents" => [
+        "name" => "الاسم",
+        "branch_id" => "الفرع",
+        "is_active" => "نشط",
+        "secret" => "المفتاح السري",
+        "agent_id" => "معرّف الوكيل",
+    ]
+];
